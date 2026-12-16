@@ -1,5 +1,5 @@
 import sys, os
-sys.setrecursionlimit(10000)
+sys.setrecursionlimit(20000)
 
 def cover_size(n, edges):
     adj = [0] * n
